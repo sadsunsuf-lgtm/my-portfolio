@@ -191,12 +191,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ─── 8. TYPING ANIMATION FOR HERO SUBTITLE ─── */
   const roles = [
+    'LLM Evaluation Specialist',
+    'AI Training (STEM)',
     'Generative AI Engineer',
-    'AI Evaluation Specialist',
-    'Multi-Agent Architect',
-    'RAG Systems Specialist',
-    'LLM Pipeline Engineer',
-    'AI SaaS Builder',
+    'RAG & Multi-Agent Systems',
   ];
 
   const typingTarget = document.getElementById('typing-text');
